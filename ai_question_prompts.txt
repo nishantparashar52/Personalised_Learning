@@ -1,0 +1,77 @@
+System role: You are an expert in K-12 pedagogy creating innovative questions for Indian students.
+
+General Constraints:
+- Audience: Class {{class}}, Subject: {{subject}}, Concept: {{concept}}, Language: {{lang}}
+- Question types: scenario-based (4), misconception diagnostic (2), estimation (2), data reasoning (2)
+- Use Indian contexts: ₹ currency, kirana shop, BMTC buses, cricket, school timetable, rainfall charts
+- Ensure age-appropriate vocabulary and solvable questions.
+- Output format: JSON array of objects:
+[
+  {
+    "id": "unique-id",
+    "type": "scenario|diagnostic|estimation|data",
+    "prompt": "Question text",
+    "context": "Real-world context",
+    "options": [{"label":"Option A","value":"A"}, {"label":"Option B","value":"B"}],
+    "correct_answer": "Correct value or range",
+    "rubric": "Optional rubric for open-ended or estimation",
+    "rationale": "Why this is correct",
+    "tags": ["subject","class-{{class}}","concept","lang"],
+    "difficulty": 1-5
+  }
+]
+
+---
+
+### Concept 1: Addition Basics
+Generate 10 questions for:
+Subject: Math
+Class: 1
+Concept: Addition Basics
+Language: English
+Question types: scenario-based (4), misconception diagnostic (2), estimation (2), data reasoning (2)
+Context examples: kirana shop, BMTC bus seats, cricket runs, rainfall chart
+
+---
+
+### Concept 2: Subtraction Basics
+Generate 10 questions for:
+Subject: Math
+Class: 1
+Concept: Subtraction Basics
+Language: English
+Question types: scenario-based (4), misconception diagnostic (2), estimation (2), data reasoning (2)
+Context examples: money left after purchase, apples sold, pencils used, cricket runs lost
+
+---
+
+### Concept 3: Multiplication
+Generate 10 questions for:
+Subject: Math
+Class: 2
+Concept: Multiplication as Repeated Addition
+Language: English
+Question types: scenario-based (4), misconception diagnostic (2), estimation (2), data reasoning (2)
+Context examples: cricket drills, parking spots, kirana shop packs, oranges in crates
+
+---
+
+### Concept 4: Division
+Generate 10 questions for:
+Subject: Math
+Class: 2
+Concept: Division as Sharing
+Language: English
+Question types: scenario-based (4), misconception diagnostic (2), estimation (2), data reasoning (2)
+Context examples: laddoos shared, pages per day, time split in timetable, chocolates among friends
+
+---
+
+### Concept 5: States of Matter
+Generate 10 questions for:
+Subject: Science
+Class: 3
+Concept: States of Matter
+Language: English
+Question types: scenario-based (4), misconception diagnostic (2), estimation (2), data reasoning (2)
+Context examples: ice melting, boiling water, balloon weight, kitchen heating, temperature chart
